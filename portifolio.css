@@ -1,0 +1,379 @@
+.logo{
+   display: flex; 
+   justify-content: space-between;
+   background-color: #121212;   
+   align-items: center;
+   height: 130px;
+}
+.photo{
+    height: 100px;
+    width: 100px;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid white ;   
+    margin-left: 20px;
+    }
+.a{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    font-size:25px ;
+    margin-right: 35px;
+}
+h1{
+    color: white;
+}
+p{
+    color: white;
+    font-size: 20px;
+}
+a{
+    text-decoration: none;
+    border-bottom: none;
+    color: white
+}
+body{
+    box-sizing: border-box;
+    margin: 0px;
+    border: 0px;
+   background-color:#010b1b ;
+    padding-top: 150px; 
+}
+.aboutme{
+    display: flex;
+    align-items: center;
+padding-bottom: 150px;
+}
+.d {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  max-width: 600px; /* يحدد عرض النص لكي لا يمتد كثيراً */
+}
+.em{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+.d p {
+  color: #94a3b8;       /* لون رمادي ناعم يبرز الاسم الأبيض أكثر */
+  font-size: 18px;
+  line-height: 1.7;
+}
+.d h3 {
+  color: #cbd5e1;
+  font-size: 22px;
+  font-weight: normal;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+.d h1 {
+  color: white;
+  font-size: 65px;      /* حجم كبير جداً مثل اسم Nour Alhadi */
+  margin-bottom: 10px;
+  font-family: Georgia, serif; /* خط كلاسيكي أنيق يشبه خط الاسم في الصورة */
+}
+.highlight {
+  color: #38bdf8;
+  font-weight: bold;
+}
+.learn{
+    text-align: center;
+    
+}
+.logo{
+       position: fixed; /* يثبت الشريط على الشاشة مهما نزلت للأسفل */
+    top: 0;          /* يجعله ملتصقاً بأعلى الشاشة تماماً */
+    left: 0;         /* يبدأ من أقصى اليسار */
+    width: 100%;     /* يمتد على كامل عرض الشاشة */
+    z-index: 1000;
+}
+.abc{
+    background-color: white;
+    border-radius: 50%;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+     min-height: 200px;
+      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
+  
+  /* 2. تشغيل حركة الطفو المستمرة (تطلع وتنزل بهدوء) */
+  animation: float 3s ease-in-out infinite;
+
+}
+.abcd{
+height: 200px;
+width: 200px;
+display: flex;
+}
+.school{
+      display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around; /* يبعدهم عن بعض لأقصى اليسار وأقصى اليمين */
+    width: 100%;
+}
+.ns {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  max-width: 600px;
+}
+.ns h2 {
+  color: white;
+  font-size: 48px;
+  font-family: Georgia, serif;
+  margin-bottom: 8px;
+}
+.ns h4 {
+  color: #38bdf8;
+  font-size: 20px;
+  font-weight: normal;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.ns p {
+  color: #94a3b8;
+  font-size: 18px;
+  line-height: 1.7;
+}
+.i {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  
+  /* 1. إضافة ظل ناعم ومتوهج حول الدائرة */
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.4);
+  
+  /* 2. تشغيل حركة الطفو المستمرة (تطلع وتنزل بهدوء) */
+  animation: float 3s ease-in-out infinite;
+}
+
+/*  حركة الطفو من الأسفل للأعلى */
+@keyframes float {
+  0% {
+    transform: translateY(0px);     /* البداية في مكانها الطبيعي */
+  }
+  50% {
+    transform: translateY(-15px);   /* ترتفع للأعلى بمقدار 15 بكسل */
+  }
+  100% {
+    transform: translateY(0px);     /* تعود لمكانها الطبيعي بنعومة */
+  }
+}
+
+
+.my{
+height: 300px;
+width: 300px;
+}
+
+.html{
+ border: 3px solid white; 
+ width:400px  ;
+ height: 400px;
+ border-radius: 10%;
+ padding: 10px;
+}
+.css{
+  border: 3px solid white;   
+  width: 400px;
+  height: 400px;
+  border-radius: 10%;
+  padding: 10px;
+}
+.zx{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-sizing: border-box;
+}
+.img{ 
+ height: 100%;
+ width: 100%;
+ border-radius: 5%;
+ object-fit: contain;   
+}
+.div{
+    height: 400px;
+    width: 400PX;
+}
+.ae{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.pro{
+    text-align: center;
+}
+.h{
+color: white;
+}
+#my_projects, section {
+    scroll-margin-top: 180px;
+}
+
+/* لجعل الانتقال ناعماً */
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif; /* خط عصري وأنيق للموقع بالكامل */
+}
+a.active {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 1.2em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+section {
+  min-height: 100vh;      /* يجعل ارتفاع القسم بحجم الشاشة بالكامل */
+  scroll-margin-top: 140px; /* يترك مسافة أعلى القسم بحجم شريط التنقل عند الضغط على الرابط */
+   min-height: auto;         /* يلغي الفراغ الفارغ الكبير أسفل كل قسم */
+  padding-bottom: 60px;     /* يترك مسافة متناسقة في نهاية القسم */
+}
+
+
+/* تنسيق الفوتر بالكامل ليتطابق مع لون الهيدر */
+footer {
+    height: 300px;
+    background-color: #161618; /* لون داكن متناسق مع شريط التنقل العلوي */
+    color: #ffffff;
+    padding: 50px 20px;
+    text-align: center; /* توسيط جميع العناصر */
+    border-top: 1px solid #2c2c35; /* خط علوي خفيف لفصل الفوتر عن المحتوى */
+    margin-top: 300px;
+    
+}
+
+/* حاوية المحتوى داخل الفوتر */
+.contact {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px; /* مسافة متساوية بين الأسطر */
+}
+
+/* تنسيق عنوان Contact me (كان مخفياً بسبب اللون الأسود) */
+.h3 {
+    color: #38bdf8; /* أزرق سماوي متناسق مع إضاءة الصورة الشخصية */
+    font-size: 28px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* تنسيق النصوص العادية */
+.contact p {
+    color: #cbd5e1; /* رمادي فاتح مريح للعين */
+    font-size: 17px;
+    margin: 0;
+}
+
+/* تمييز رقم الهاتف وجعله واضحاً */
+.contact p:nth-of-type(3) {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin: 5px 0 15px 0;
+}
+
+/* تحويل رابط الواتساب إلى زر احترافي */
+.whatsapp {
+    display: inline-block;
+    background-color: #25D366; /* لون الواتساب الرسمي */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+}
+
+/* تأثير عند تمرير الماوس على الزر */
+.whatsapp:hover {
+    background-color: #1ebe57;
+    transform: translateY(-3px); /* حركة ارتفاع بسيطة */
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+}
+/* تفعيل التمرير الناعم */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 1. الحالة العادية للروابط (أبيض وبخط عادي) */
+header a {
+  color: white !important;
+  font-family: Arial, sans-serif; /* نوع الخط العادي */
+  text-decoration: none;
+  transition: 0.3s; /* حركة ناعمة عند التغيير */
+}
+
+/* 2. عندما تكون عند القسم: يصبح رمادي ويتغير شكل خطه */
+body:has([id="about me"]:target) header a[href="#about me"],
+body:has([id="my learn"]:target) header a[href="#my learn"],
+body:has([id="my projects"]:target) header a[href="#my projects"],
+body:has(#messageme:target) header a[href="#messageme"] {
+  color: #9e9e9e !important; /* لون رمادي */
+  font-family: 'Georgia', serif !important; /* نوع خط مختلف وأنيق */
+  font-style: italic !important; /* خط مائل لتمييزه أكثر */
+}
+
+
+
+
+
+@media (max-width: 450px) {
+  /* 1. إخفاء صورة اللوغو في الهيدر بالقوة */
+  .photo {
+    display: none !important;
+  }
+
+  /* 2. توسيط الروابط في الهيدر */
+  .a {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+  }
+
+  /* 3. قلب ترتيب النص والصورة في قسم about me (استهدفنا .em بدلاً من .aboutme) */
+  .em {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+  }
+  .school {
+    display: flex !important;
+    flex-direction: column-reverse !important; /* أو column إذا أردت النص فوق الصورة */
+    align-items: center !important;
+  }
+  .zx{
+    display: flex !important;
+    flex-direction: column!important;
+  }
+    .ae {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 50px !important;
+    width: 100% !important;
+        margin-right: 40px !important;
+        box-sizing: border-box;
+   }
+ 
+}
+
