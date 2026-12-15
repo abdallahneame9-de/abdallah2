@@ -290,90 +290,185 @@ footer {
     margin: 5px 0 15px 0;
 }
 
-/* تحويل رابط الواتساب إلى زر احترافي */
-.whatsapp {
-    display: inline-block;
-    background-color: #25D366; /* لون الواتساب الرسمي */
-    color: #ffffff;
-    text-decoration: none;
-    padding: 12px 28px;
-    border-radius: 8px;
-    font-weight: bold;
-    font-size: 16px;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+/* تنسيق زر الإيميل الجديد */
+.email-btn {
+  display: inline-block;
+  background-color: #38bdf8; /* لون أزرق سماوي متناسق مع إضاءة صورتك */
+  color: #010b1b; /* لون نص داكن ليكون واضحاً وسهل القراءة */
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.25);
 }
 
 /* تأثير عند تمرير الماوس على الزر */
-.whatsapp:hover {
-    background-color: #1ebe57;
-    transform: translateY(-3px); /* حركة ارتفاع بسيطة */
-    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+.email-btn:hover {
+  background-color: #0284c7; /* أزرق أغمق قليلاً عند التمرير */
+  color: #ffffff; /* يصبح النص أبيض */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(56, 189, 248, 0.4);
 }
+
 /* تفعيل التمرير الناعم */
 html {
   scroll-behavior: smooth;
 }
 
-/* 1. الحالة العادية للروابط (أبيض وبخط عادي) */
+/* الحالة العادية للروابط */
 header a {
-  color: white !important;
-  font-family: Arial, sans-serif; /* نوع الخط العادي */
+  color: white;
+  font-family: Arial, sans-serif;
   text-decoration: none;
-  transition: 0.3s; /* حركة ناعمة عند التغيير */
+  transition: all 0.3s ease;
 }
 
-/* 2. عندما تكون عند القسم: يصبح رمادي ويتغير شكل خطه */
-body:has([id="about me"]:target) header a[href="#about me"],
-body:has([id="my learn"]:target) header a[href="#my learn"],
-body:has([id="my projects"]:target) header a[href="#my projects"],
+/* يتغير اللون وشكل الخط للرابط الذي تم النقر عليه */
+body:has(#about-me:target) header a[href="#about-me"],
+body:has(#my-learn:target) header a[href="#my-learn"],
+body:has(#my-projects:target) header a[href="#my-projects"],
 body:has(#messageme:target) header a[href="#messageme"] {
-  color: #9e9e9e !important; /* لون رمادي */
-  font-family: 'Georgia', serif !important; /* نوع خط مختلف وأنيق */
-  font-style: italic !important; /* خط مائل لتمييزه أكثر */
+  color: #38bdf8; /* لون أزرق سماوي متناسق مع موقعك (أو اتركه #9e9e9e للرمادي) */
+  font-family: 'Georgia', serif; /* تغيير شكل الخط */
+  font-style: italic; /* جعل الخط مائلاً */
+  font-weight: bold; /* جعله عريضاً */
 }
 
 
+/* تنسيق الشاشات الصغيرة (أكبر عرض 540 بيكسل) */
+@media (max-width: 540px) {
 
+  /* 1. شريط التنقل (Header) */
+  .logo {
+    flex-direction: column;
+    height: auto;
+    padding: 15px 10px;
+    gap: 12px;
+  }
 
-
-@media (max-width: 450px) {
-  /* 1. إخفاء صورة اللوغو في الهيدر بالقوة */
   .photo {
-    display: none !important;
+    height: 65px;
+    width: 65px;
   }
 
-  /* 2. توسيط الروابط في الهيدر */
+  img {
+    margin-left: 0; /* إلغاء الإزاحة الجانبية */
+  }
+
   .a {
-    display: flex !important;
-    flex-direction: row !important;
-    justify-content: center !important;
-    align-items: center !important;
-    width: 100% !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    font-size: 16px;
+    margin-right: 0;
   }
 
-  /* 3. قلب ترتيب النص والصورة في قسم about me (استهدفنا .em بدلاً من .aboutme) */
+  /* ضبط المسافة العلوية للجسم لتناسب ارتفاع الهيدر الجديد */
+  body {
+    padding-top: 165px;
+  }
+
+  section {
+    scroll-margin-top: 170px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  /* 2. قسم التعريف (About Me) */
   .em {
-    display: flex !important;
-    flex-direction: column-reverse !important;
+    flex-direction: column-reverse; /* وضع الصورة فوق النص */
+    text-align: center;
+    gap: 25px;
   }
+
+  .d {
+    text-align: center;
+    align-items: center;
+  }
+
+  .d h1 {
+    font-size: 38px;
+  }
+
+  .d h3 {
+    font-size: 18px;
+  }
+
+  .d p {
+    font-size: 16px;
+  }
+
+  .my, .i {
+    width: 210px;
+    height: 210px;
+  }
+
+  .aboutme {
+    padding-bottom: 60px;
+  }
+
+  /* 3. قسم التعلم (Where did I learn) */
   .school {
-    display: flex !important;
-    flex-direction: column-reverse !important; /* أو column إذا أردت النص فوق الصورة */
-    align-items: center !important;
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 20px;
   }
-  .zx{
-    display: flex !important;
-    flex-direction: column!important;
+
+  .ns {
+    text-align: center;
+    align-items: center;
   }
-    .ae {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 50px !important;
-    width: 100% !important;
-        margin-right: 40px !important;
-        box-sizing: border-box;
-   }
- 
+
+  .ns h2 {
+    font-size: 32px;
+  }
+
+  .abcd {
+    width: 150px;
+    height: 150px;
+  }
+
+  .abc {
+    min-height: 150px;
+  }
+
+  /* بطاقات HTML و CSS */
+  .zx {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .html, .css {
+    width: 100%;
+    max-width: 340px;
+    height: auto; /* جعل الارتفاع مرناً ليتسع للنص دون قص */
+    padding: 20px 15px;
+  }
+
+  /* 4. قسم المشاريع (My Projects) */
+  .ae {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .div {
+    width: 100%;
+    max-width: 340px;
+    height: 260px;
+  }
+
+  /* 5. الفوتر (Footer) */
+  footer {
+    height: auto;
+    margin-top: 100px;
+    padding: 40px 15px;
+  }
 }
+
+
+
+
+
 
