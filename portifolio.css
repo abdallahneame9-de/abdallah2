@@ -3,11 +3,13 @@
    justify-content: space-between;
    background-color: #121212;   
    align-items: center;
-   height: 130px;
+   height: 60px;
 }
 .photo{
-    height: 100px;
-    width: 100px;
+    height: 50px;
+    width: 50px;
+    align-items: center;
+    display: flex;
 }
 img{
     height: 100%;
@@ -21,7 +23,7 @@ img{
     display: flex;
     align-items: center;
     gap: 35px;
-    font-size:25px ;
+    font-size:20px ;
     margin-right: 35px;
 }
 h1{
@@ -293,7 +295,7 @@ footer {
 /* تنسيق زر الإيميل الجديد */
 .email-btn {
   display: inline-block;
-  background-color: #38bdf8; /* لون أزرق سماوي متناسق مع إضاءة صورتك */
+  background-color: #25D366; /* أخضر واتساب الأساسي */
   color: #010b1b; /* لون نص داكن ليكون واضحاً وسهل القراءة */
   text-decoration: none;
   padding: 12px 28px;
@@ -301,16 +303,17 @@ footer {
   font-weight: bold;
   font-size: 16px;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.25);
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25); /* ظل أخضر ناعم بدلاً من الأزرق */
 }
 
 /* تأثير عند تمرير الماوس على الزر */
 .email-btn:hover {
-  background-color: #0284c7; /* أزرق أغمق قليلاً عند التمرير */
-  color: #ffffff; /* يصبح النص أبيض */
+  background-color: #128C7E; /* أخضر واتساب أغمق عند التمرير */
+  color: #ffffff; /* يصبح النص أبيض ليتناسب مع الخلفية الداكنة */
   transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(56, 189, 248, 0.4);
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4); /* ظل أخضر أقوى مع ارتفاع الزر */
 }
+
 
 /* تفعيل التمرير الناعم */
 html {
